@@ -43,43 +43,11 @@ In digital systems if we have to perform any operation we have to specify some t
 * Shift operation
 * Control functions.     
 
-      ![](https://drive.google.com/file/d/1yXs_tOWs_mTmlEYScLvLkUFyxO5VA-ru/view?usp=share_link)
 Let us consider an example of d flip-flop :
 
+![verilog](https://user-images.githubusercontent.com/73732585/223394112-f62bad31-f2b5-4ccb-bbb7-df28a93e2f56.png)
 
-![](https://drive.google.com/file/d/1yXs_tOWs_mTmlEYScLvLkUFyxO5VA-ru/view?usp=share_link)
-
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a10f9108-7fff-6ee9-cdf2-2c330ddb0210"><div dir="ltr" style="margin-left:0pt;" width: 300px; height: 350px; background-color: beige; color: black;>
-
-module d_ff( d , clk , reset , q ,qb); <br>
-input d, clk, reset ; <br>
-output q,qb;<br>
-reg q,qb;<br>
-always @ ( posedge clk orposedge reset) <br>
-begin <br>
-if (reset) <br>
-begin <br>
-q = 1'b0; <br>
-qb=~q; <br>
-end <br>
-else <br>
-begin <br>
-q = d; <br>
-qb=~q; <br>
-end <br>
-end
-<br>
-endmodule
---
-
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
-
-![](https://drive.google.com/file/d/1yXs_tOWs_mTmlEYScLvLkUFyxO5VA-ru/view?usp=share_link)
+![RTL-schematic-diagram-of-D-flipflop](https://user-images.githubusercontent.com/73732585/223395277-f4408022-3a6c-46e1-a88b-487bb030b08f.png)
 
 
 
