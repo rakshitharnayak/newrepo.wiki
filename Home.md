@@ -43,7 +43,7 @@ In digital systems if we have to perform any operation we have to specify some t
 * Shift operation
 * Control functions.     
 
-      
+      ![](https://drive.google.com/file/d/1yXs_tOWs_mTmlEYScLvLkUFyxO5VA-ru/view?usp=share_link)
 Let us consider an example of d flip-flop :
 
 
